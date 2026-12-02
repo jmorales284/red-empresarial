@@ -1,0 +1,9 @@
+# /etc/postgresql/16/main/pg_hba.conf (líneas relevantes, tal como quedaron en el laboratorio)
+# TYPE  DATABASE        USER            ADDRESS                 METHOD
+host    all             all             127.0.0.1/32            scram-sha-256
+host    all             all             ::1/128                 scram-sha-256
+# Acceso remoto a la BD de Drupal desde el servidor web
+host    db_drupal       user_drupal     192.168.100.2/24        md5
+
+# Mejora recomendada (ver README): limitar a un solo host y usar SCRAM
+# host  db_drupal       user_drupal     192.168.100.2/32        scram-sha-256

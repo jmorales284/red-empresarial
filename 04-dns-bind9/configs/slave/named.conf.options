@@ -1,0 +1,17 @@
+// Servidor DNS esclavo — dns2.practica.test (192.168.100.7)
+options {
+        directory "/var/cache/bind";
+
+        recursion yes;
+        allow-query { localhost; 192.168.100.0/24; };
+        allow-transfer { none; };          // el esclavo no transfiere a nadie
+
+        forwarders {
+            8.8.8.8;
+            8.8.4.4;
+        };
+
+        dnssec-validation auto;
+        listen-on { any; };
+        listen-on-v6 { any; };
+};

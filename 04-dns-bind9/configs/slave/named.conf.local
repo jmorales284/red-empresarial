@@ -1,0 +1,11 @@
+zone "practica.test" {
+    type slave;
+    file "/var/cache/bind/practica.test.db";
+    masters { 192.168.100.4; };
+};
+
+zone "100.168.192.in-addr.arpa" {
+    type slave;
+    file "/var/cache/bind/practica.test.rev";
+    masters { 192.168.100.4; };
+};

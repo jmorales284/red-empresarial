@@ -1,0 +1,23 @@
+;
+; Zona directa: practica.test
+;
+$TTL    604800
+@       IN      SOA     dns1.practica.test. admin.practica.test. (
+                              3         ; Serial
+                         604800         ; Refresh
+                          86400         ; Retry
+                        2419200         ; Expire
+                         604800 )       ; Negative Cache TTL
+;
+@               IN      NS      dns1.practica.test.
+@               IN      NS      dns2.practica.test.
+
+dns1            IN      A       192.168.100.4
+dns2            IN      A       192.168.100.7
+dhcp            IN      A       192.168.100.5
+bd              IN      A       192.168.100.3
+proxy           IN      A       192.168.100.6
+gateway         IN      A       192.168.100.1
+www             IN      A       192.168.100.2
+wordpress       IN      A       192.168.100.2
+drupal          IN      A       192.168.100.2

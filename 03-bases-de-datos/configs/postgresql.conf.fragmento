@@ -1,0 +1,2 @@
+# /etc/postgresql/16/main/postgresql.conf (fragmento modificado)
+listen_addresses = '*'          # escuchar en todas las interfaces (el acceso lo limita pg_hba.conf)

@@ -1,0 +1,23 @@
+;
+; Zona inversa: 100.168.192.in-addr.arpa
+;
+$TTL    86400
+@       IN      SOA     dns1.practica.test. admin.practica.test. (
+                              2         ; Serial
+                         604800         ; Refresh
+                          86400         ; Retry
+                        2419200         ; Expire
+                          86400 )       ; Negative Cache TTL
+;
+@       IN      NS      dns1.practica.test.
+@       IN      NS      dns2.practica.test.
+
+1       IN      PTR     gateway.practica.test.
+2       IN      PTR     www.practica.test.
+2       IN      PTR     wordpress.practica.test.
+2       IN      PTR     drupal.practica.test.
+3       IN      PTR     bd.practica.test.
+4       IN      PTR     dns1.practica.test.
+5       IN      PTR     dhcp.practica.test.
+6       IN      PTR     proxy.practica.test.
+7       IN      PTR     dns2.practica.test.

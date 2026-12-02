@@ -1,0 +1,17 @@
+// Servidor DNS maestro — dns1.practica.test (192.168.100.4)
+options {
+        directory "/var/cache/bind";
+
+        recursion yes;
+        allow-query { localhost; 192.168.100.0/24; };   // solo la red interna
+        allow-transfer { 192.168.100.7; };               // solo el esclavo
+
+        forwarders {
+            8.8.8.8;
+            8.8.4.4;
+        };
+
+        dnssec-validation auto;
+        listen-on { any; };
+        listen-on-v6 { any; };
+};

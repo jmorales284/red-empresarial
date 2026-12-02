@@ -1,0 +1,5 @@
+# /etc/mysql/mysql.conf.d/mysqld.cnf (fragmento modificado)
+[mysqld]
+# Antes: bind-address = 127.0.0.1 (solo local)
+bind-address        = 192.168.100.3     # escucha en la IP del servidor de BD
+mysqlx-bind-address = 127.0.0.1
