@@ -1,3 +1,5 @@
+🌐 [English](README.en.md) · **Español**
+
 # Red empresarial: diseño e implementación de servicios de red
 
 Implementación desde cero de la infraestructura de red de una **empresa simulada** en VirtualBox: gateway/firewall con NAT, servidor web con HTTPS, bases de datos MySQL y PostgreSQL, **DNS maestro y esclavos con transferencia de zonas**, DHCP y, al final, la **centralización de DHCP y DNS en el firewall**. Todo sobre **Ubuntu Server 24.04**, **OPNsense** y **Endian Firewall**, administrado por SSH y documentado con grabaciones de terminal.
